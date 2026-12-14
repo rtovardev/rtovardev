@@ -14,11 +14,14 @@ I'm Ricardo, from Panama. I turn AI chats into systems that remember your contex
 
 ## Start here
 
-Your own AI operating system, in one folder of plain text. Install the skills, open an empty folder and type `/setup-aios`:
+Your own AI operating system, in one folder of plain text. Make a folder, install the skills in it and open your agent there:
 
 ```bash
+mkdir my-aios && cd my-aios
 npx skills@latest add rtovardev/skills
 ```
+
+Then type `/setup-aios` (`$setup-aios` in Codex). It interviews you and builds it.
 
 | Repo | What you get |
 | --- | --- |
