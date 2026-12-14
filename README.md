@@ -20,6 +20,14 @@ I'm Ricardo Tovar, from Panama 🇵🇦. I build AI agents and production automa
 | **[rtovardev/talleres](https://github.com/rtovardev/talleres)** | Hands-on learning path of 6 workshops on applied AI and agents in Spanish, with Colab notebooks and PDF guides (MIT + CC BY 4.0) |
 | **[MART Automations](https://martautomations.com)** | Co-founder — production automation and AI agents for businesses |
 
+## Stack
+
+| Area | Tools |
+| --- | --- |
+| **Languages & Web** | TypeScript, Python, Next.js, FastAPI, Node.js |
+| **AI & Agents** | Claude Code, Codex, Agent Skills, MCP, Pydantic AI, LangChain |
+| **Data & Infra** | PostgreSQL, Neon, Cloudflare Workers, Vercel, Docker, Linux, GitHub Actions |
+
 ## Quick install
 
 ```bash
