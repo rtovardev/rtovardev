@@ -1,5 +1,5 @@
 <p>
-  <a href="https://ricardotovar.vercel.app">
+  <a href="https://ricardotovar.ricardotovar-dev.workers.dev">
     <picture>
       <source media="(prefers-color-scheme: dark)" srcset="assets/logo-dark.svg">
       <source media="(prefers-color-scheme: light)" srcset="assets/logo-light.svg">
@@ -8,31 +8,26 @@
   </a>
 </p>
 
-# I build with AI and teach you how.
+# AI engineering · IA con criterio, sin humo.
 
-I'm Ricardo, from Panama. I turn AI chats into systems that remember your context and do your repeated work, and I share what I learn in open source and hands-on workshops.
+I'm Ricardo Tovar, from Panama 🇵🇦. I build AI agents and production automation as co-founder of **[MART Automations](https://martautomations.com)**, and share practical open-source tools and workshops for working and studying with AI.
 
-## Start here
+## Public work
 
-Your own AI operating system, in one folder of plain text. Make a folder, install the skills in it and open your agent there:
+| Project | What you get |
+| --- | --- |
+| **[rtovardev/skills](https://github.com/rtovardev/skills)** | Agent skills for productivity, study, and your own plain-text wiki (`setup-wiki`, `tend-wiki`, `align`, `/finish`, `recap-session`, `tend-skills`, `document-work`, `exam-prep`). Install with `npx skills@latest add rtovardev/skills` |
+| **[rtovardev/talleres](https://github.com/rtovardev/talleres)** | Hands-on learning path of 6 workshops on applied AI and agents in Spanish, with Colab notebooks and PDF guides (MIT + CC BY 4.0) |
+| **[MART Automations](https://martautomations.com)** | Co-founder — production automation and AI agents for businesses |
+
+## Quick install
 
 ```bash
-mkdir my-aios && cd my-aios
 npx skills@latest add rtovardev/skills
 ```
 
-Then type `/setup-aios` (`$setup-aios` in Codex). It interviews you and builds it.
+Questions or feedback? Open an issue in either repo, in English or Spanish.
 
-| Repo | What you get |
-| --- | --- |
-| **[skills](https://github.com/rtovardev/skills)** | Agent skills beyond code: set up your AIOS, agree on long work, run it to done and keep what you learned |
-| **[talleres](https://github.com/rtovardev/talleres)** | Six workshops on applied AI and agents, with notebooks and guides. In Spanish |
-| **[pydantic-pycon](https://github.com/rtovardev/pydantic-pycon)** | AI agents with Pydantic AI: my PyCon Panamá 2026 talk |
+---
 
-Questions or feedback? Open an issue in the repo, in English or Spanish. I read them all.
-
-## En español
-
-Construyo con IA y te enseño cómo. Si quieres montar tu propio sistema conmigo, [agenda una llamada de 15 minutos](https://ricardotovar.vercel.app/#consultoria). También soy cofundador de [MART Automations](https://martautomations.com).
-
-[Web](https://ricardotovar.vercel.app) · [LinkedIn](https://www.linkedin.com/in/ricardotovar-ai) · [Instagram](https://www.instagram.com/ricardotovar.ai) · [X](https://x.com/rtovardev)
+[Web](https://ricardotovar.ricardotovar-dev.workers.dev) · [MART Automations](https://martautomations.com) · [LinkedIn](https://www.linkedin.com/in/ricardotovar-ai) · [Instagram](https://www.instagram.com/ricardotovar.ai) · [X](https://x.com/rtovardev)
