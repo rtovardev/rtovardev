@@ -23,7 +23,7 @@ I'm **Ricardo Tovar**, from Panama 🇵🇦 — co-founder & CTO at **[MART auto
 
 | Project | What it is |
 | --- | --- |
-| **[MART automations](https://martautomations.com)** | **MART Workspace** (AI agent workspace for teams with persistent memory & human approval), the **De cero a oro** course, AI consulting, and web development |
+| **[MART automations](https://martautomations.com)** | **MART Workspace** (malleable, all-in-one software built on top of AI agents — persistent memory, connected tools & human approval, built for teams), the **De cero a oro** course, AI consulting, and web development |
 | **[rtovardev/skills](https://github.com/rtovardev/skills)** | 9 self-contained agent skills across **wiki**, **productivity**, and **git** (`/wiki`, `document-work`, `align`, `/finish`, `recap-session`, `web-research`, `/tend-skills`, `git-start`, `git-ship`) |
 | **[rtovardev/talleres](https://github.com/rtovardev/talleres)** | Hands-on learning path of 6 applied AI & agents workshops in Spanish with Colab notebooks and PDF guides (MIT + CC BY 4.0) |
 
